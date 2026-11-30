@@ -11,29 +11,29 @@ Building software. Solving problems. Exploring technology.
 
 </div>---
 
-👨‍💻 About Me
+About Me
 
 I'm a software developer passionate about building modern applications, designing robust backend architectures, and exploring the intersection of software engineering, data science, and artificial intelligence.
 
 My background combines software development, machine learning, data analysis, and full-stack engineering.
 
-- 🔭 Building scalable backend systems and full-stack applications.
-- 🌱 Exploring Rust, C#, TypeScript and modern software architecture.
-- 🧠 Interested in Artificial Intelligence, Machine Learning and Data Engineering.
-- ⚙️ Passionate about API development, databases and distributed systems.
-- 🤖 Exploring AI-assisted software engineering with Claude Code and ChatGPT.
-- 🌍 Interested in open-source projects and technological innovation in Africa.
+-  Building scalable backend systems and full-stack applications.
+-  Exploring Rust, C#, TypeScript and modern software architecture.
+-  Interested in Artificial Intelligence, Machine Learning and Data Engineering.
+-  Passionate about API development, databases and distributed systems.
+-  Exploring AI-assisted software engineering with Claude Code and ChatGPT.
+-  Interested in open-source projects and technological innovation in Africa.
 - 🇨🇩 Supporting the growth of the Congolese developer ecosystem.
 
 ---
 
-🛠️ Tech Stack & Technologies
+ Tech Stack & Technologies
 
-💻 Programming Languages
+ Programming Languages
 
 <p align="left">
 <img src="https://skillicons.dev/icons?i=python,rust,cs,typescript,javascript" />
-</p>⚙️ Backend Development & Frameworks
+</p> Backend Development & Frameworks
 
 <p align="left">
 <img src="https://skillicons.dev/icons?i=django,flask,fastapi,dotnet" />
@@ -42,11 +42,11 @@ My background combines software development, machine learning, data analysis, an
 - FastAPI
 - ASP.NET Core
 
-🎨 Frontend Development
+ Frontend Development
 
 <p align="left">
 <img src="https://skillicons.dev/icons?i=react,angular,html,css,tailwind" />
-</p>🗄️ Databases & Backend Services
+</p> Databases & Backend Services
 
 <p align="left">
 <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,supabase" />
@@ -55,7 +55,7 @@ My background combines software development, machine learning, data analysis, an
 - SQLite
 - Supabase
 
-🤖 Artificial Intelligence & Machine Learning
+ Artificial Intelligence & Machine Learning
 
 <p align="left">
 <img src="https://skillicons.dev/icons?i=tensorflow,pytorch" />
@@ -64,11 +64,13 @@ My background combines software development, machine learning, data analysis, an
 <p align="left">
 <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white" />
 <img src="https://img.shields.io/badge/ChatGPT-412991?style=for-the-badge&logo=openai&logoColor=white" />
-</p>🚀 DevOps, CI/CD & Infrastructure
+</p> DevOps, CI/CD & Infrastructure
 
 <p align="left">
 <img src="https://skillicons.dev/icons?i=docker,linux,bash,git,github,githubactions,jenkins" />
-</p>📊 Monitoring & Observability
+
+<br/>
+</p> Monitoring & Observability
 
 <p align="left">
 <img src="https://skillicons.dev/icons?i=grafana" />
@@ -76,13 +78,13 @@ My background combines software development, machine learning, data analysis, an
 - Application monitoring
 - Infrastructure observability
 
-🖥️ Development Environment
+ Development Environment
 
 <p align="left">
 <img src="https://skillicons.dev/icons?i=vscode,visualstudio,gitlab" />
 </p>---
 
-🚀 Areas of Interest
+ Areas of Interest
 
 Domain| Focus
 Backend Engineering| APIs, microservices, system architecture
