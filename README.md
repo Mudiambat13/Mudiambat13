@@ -1,4 +1,4 @@
-<div align="center">Jonathan Mudiambat 
+<div align="center">Jonathan Mudiambat 👨‍💻
 
 Backend & Full-Stack Developer | Data Science & AI Enthusiast
 
@@ -11,25 +11,25 @@ Building software. Solving problems. Exploring technology.
 
 </div>---
 
-About Me
+👨‍💻 About Me
 
 I'm a software developer passionate about building modern applications, designing robust backend architectures, and exploring the intersection of software engineering, data science, and artificial intelligence.
 
 My background combines software development, machine learning, data analysis, and full-stack engineering.
 
-- Building scalable backend systems and full-stack applications.
-- l Exploring Rust, C#, TypeScript and modern software architecture.
-- Interested in Artificial Intelligence, Machine Learning and Data Engineering.
-- Passionate about API development, databases and distributed systems.
-- Exploring AI-assisted software engineering with Claude Code and ChatGPT.
-- Interested in open-source projects and technological innovation in Africa.
+- 🔭 Building scalable backend systems and full-stack applications.
+- 🌱 Exploring Rust, C#, TypeScript and modern software architecture.
+- 🧠 Interested in Artificial Intelligence, Machine Learning and Data Engineering.
+- ⚙️ Passionate about API development, databases and distributed systems.
+- 🤖 Exploring AI-assisted software engineering with Claude Code and ChatGPT.
+- 🌍 Interested in open-source projects and technological innovation in Africa.
 - 🇨🇩 Supporting the growth of the Congolese developer ecosystem.
 
 ---
 
 🛠️ Tech Stack & Technologies
 
-Programming Languages
+💻 Programming Languages
 
 <p align="left">
 <img src="https://skillicons.dev/icons?i=python,rust,cs,typescript,javascript" />
@@ -42,7 +42,7 @@ Programming Languages
 - FastAPI
 - ASP.NET Core
 
- Frontend Development
+🎨 Frontend Development
 
 <p align="left">
 <img src="https://skillicons.dev/icons?i=react,angular,html,css,tailwind" />
@@ -55,7 +55,7 @@ Programming Languages
 - SQLite
 - Supabase
 
-Artificial Intelligence & Machine Learning
+🤖 Artificial Intelligence & Machine Learning
 
 <p align="left">
 <img src="https://skillicons.dev/icons?i=tensorflow,pytorch" />
@@ -68,7 +68,7 @@ Artificial Intelligence & Machine Learning
 
 <p align="left">
 <img src="https://skillicons.dev/icons?i=docker,linux,bash,git,github,githubactions,jenkins" />
-</p> Monitoring & Observability
+</p>📊 Monitoring & Observability
 
 <p align="left">
 <img src="https://skillicons.dev/icons?i=grafana" />
@@ -82,7 +82,7 @@ Artificial Intelligence & Machine Learning
 <img src="https://skillicons.dev/icons?i=vscode,visualstudio,gitlab" />
 </p>---
 
- Areas of Interest
+🚀 Areas of Interest
 
 Domain| Focus
 Backend Engineering| APIs, microservices, system architecture
@@ -95,7 +95,7 @@ Open Source| Collaborative software development
 
 ---
 
- Featured Projects
+📌 Featured Projects
 
 A selection of projects and initiatives I'm developing.
 
@@ -109,13 +109,13 @@ More projects available on my GitHub repositories.
 
 ---
 
-GitHub Statistics
+📊 GitHub Statistics
 
 <div align="center"><img height="165" src="https://github-readme-stats.vercel.app/api?username=Mudiambat13&show_icons=true&theme=tokyonight&hide_border=true" /><img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mudiambat13&layout=compact&theme=tokyonight&hide_border=true" /><br/><br/>
 
 <img src="https://streak-stats.demolab.com?user=Mudiambat13&theme=tokyonight&hide_border=true" /></div>---
 
-Open Source & Community
+🌍 Open Source & Community
 
 I believe technology should create opportunities, empower people, and solve real-world problems.
 
@@ -125,7 +125,7 @@ I also believe in collaboration, knowledge sharing, and building technology that
 
 ---
 
-<div align="center"> Building locally. Thinking globally.
+<div align="center">💡 Building locally. Thinking globally.
 
 Code with purpose. Build with passion.
 
