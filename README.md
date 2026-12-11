@@ -11,9 +11,9 @@ Building software. Solving problems. Exploring technology.
     <img src="https://img.shields.io/badge/GitHub-Mudiambat13-181717?style=for-the-badge&logo=github" alt="GitHub"/>
   </a>
   <img src="https://komarev.com/ghpvc/?username=Mudiambat13&style=for-the-badge&color=0e75b6" alt="Profile Views"/>
-</p>---
+</p>
 
-🚀 About Me
+   About Me
 
 I'm a software developer passionate about building modern applications, designing robust backend architectures, and exploring the intersection of software engineering, data science, and artificial intelligence.
 
@@ -28,7 +28,7 @@ My background combines software development, machine learning, data analysis, an
 - 🌍 Interested in open-source innovation and technology in Africa.
 - 🇨🇩 Supporting the growth of the Congolese developer ecosystem.
 
----
+
 
 🛠️ Tech Stack & Technologies
 
@@ -103,7 +103,7 @@ My background combines software development, machine learning, data analysis, an
 
 <p>
   <img src="https://skillicons.dev/icons?i=vscode,visualstudio,gitlab" alt="Development Tools"/>
-</p>---
+</p>
 
 🎯 Areas of Interest
 
@@ -117,7 +117,7 @@ DevOps| Docker, CI/CD and automation
 Infrastructure| Linux, monitoring and observability
 Open Source| Collaborative software development
 
----
+
 
 📌 Featured Projects
 
@@ -133,7 +133,7 @@ UNIVERSITY OS| University management ecosystem| Rust, Iced
 
 More projects available in my GitHub repositories.
 
----
+
 
 📊 GitHub Statistics
 
@@ -142,7 +142,7 @@ More projects available in my GitHub repositories.
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mudiambat13&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
 </p><p align="center">
   <img src="https://streak-stats.demolab.com?user=Mudiambat13&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak"/>
-</p>---
+</p>
 
 🌍 Open Source & Community
 
@@ -152,7 +152,7 @@ I'm particularly interested in contributing to open-source projects and strength
 
 I believe in collaboration, knowledge sharing, continuous learning, and building technology that creates a positive impact.
 
----
+
 
 🤝 Let's Connect
 
