@@ -19,24 +19,14 @@ I'm a software developer passionate about building modern applications, designin
 
 My background combines software development, machine learning, data analysis, and full-stack engineering.
 
-- 🔭 Building scalable backend systems and full-stack applications.
-- 🦀 Exploring Rust and high-performance software engineering.
-- 💻 Developing applications with Python, C#, .NET, and TypeScript.
-- 🤖 Exploring Artificial Intelligence, Machine Learning, and Data Engineering.
-- 🔌 Interested in API development, databases, and distributed systems.
-- 🧠 Leveraging AI-assisted development with Claude Code and ChatGPT.
-- 🌍 Interested in open-source innovation and technology in Africa.
-- 🇨🇩 Supporting the growth of the Congolese developer ecosystem.
 
+  Tech Stack & Technologies
 
-
-🛠️ Tech Stack & Technologies
-
-💻 Programming Languages
+  Programming Languages
 
 <p>
   <img src="https://skillicons.dev/icons?i=python,rust,cs,typescript,javascript" alt="Programming Languages"/>
-</p>⚙️ Backend Development
+</p>  Backend Development
 
 <p>
   <img src="https://skillicons.dev/icons?i=django,flask,fastapi,dotnet" alt="Backend Technologies"/>
@@ -46,7 +36,7 @@ My background combines software development, machine learning, data analysis, an
 - ASP.NET Core
 - RESTful API Development
 
-🎨 Frontend Development
+   Frontend Development
 
 <p>
   <img src="https://skillicons.dev/icons?i=react,angular,html,css,tailwind" alt="Frontend Technologies"/>
@@ -56,7 +46,7 @@ My background combines software development, machine learning, data analysis, an
 - HTML5 & CSS3
 - Tailwind CSS
 
-🗄️ Databases & Backend Services
+  Databases & Backend Services
 
 <p>
   <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,supabase" alt="Database Technologies"/>
@@ -65,7 +55,7 @@ My background combines software development, machine learning, data analysis, an
 - SQLite
 - Supabase
 
-🤖 Artificial Intelligence & Machine Learning
+  Artificial Intelligence & Machine Learning
 
 <p>
   <img src="https://skillicons.dev/icons?i=tensorflow,pytorch" alt="AI and Machine Learning"/>
@@ -75,12 +65,12 @@ My background combines software development, machine learning, data analysis, an
 - Scientific Computing
 - Predictive Modeling
 
-🧠 AI Development Assistants
+  AI Development Assistants
 
 <p>
   <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code"/>
   <img src="https://img.shields.io/badge/ChatGPT-412991?style=for-the-badge&logo=openai&logoColor=white" alt="ChatGPT"/>
-</p>🐳 DevOps, CI/CD & Infrastructure
+</p>  DevOps, CI/CD & Infrastructure
 
 <p>
   <img src="https://skillicons.dev/icons?i=docker,linux,bash,git,github,githubactions,jenkins" alt="DevOps Technologies"/>
@@ -91,7 +81,7 @@ My background combines software development, machine learning, data analysis, an
 - Jenkins
 - CI/CD Automation
 
-📊 Monitoring & Observability
+  Monitoring & Observability
 
 <p>
   <img src="https://skillicons.dev/icons?i=grafana" alt="Grafana"/>
@@ -99,27 +89,13 @@ My background combines software development, machine learning, data analysis, an
 - Application Monitoring
 - Infrastructure Observability
 
-🖥️ Development Environment
+  Development Environment
 
 <p>
   <img src="https://skillicons.dev/icons?i=vscode,visualstudio,gitlab" alt="Development Tools"/>
 </p>
 
-🎯 Areas of Interest
-
-Domain| Focus
-Backend Engineering| APIs, system architecture, scalable services
-Full-Stack Development| Modern web applications
-Systems Programming| Rust and high-performance applications
-Data Science| Data analysis and visualization
-Machine Learning| Predictive models and AI
-DevOps| Docker, CI/CD and automation
-Infrastructure| Linux, monitoring and observability
-Open Source| Collaborative software development
-
-
-
-📌 Featured Projects
+Featured Projects
 
 A selection of projects and initiatives I'm building.
 
@@ -144,7 +120,7 @@ More projects available in my GitHub repositories.
   <img src="https://streak-stats.demolab.com?user=Mudiambat13&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak"/>
 </p>
 
-🌍 Open Source & Community
+Open Source & Community
 
 I believe technology should create opportunities, empower people, and solve real-world problems.
 
@@ -154,14 +130,14 @@ I believe in collaboration, knowledge sharing, continuous learning, and building
 
 
 
-🤝 Let's Connect
+Let's Connect
 
 <p align="center">
   <a href="https://github.com/Mudiambat13">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
 </p><p align="center">
-  💡 Building locally. Thinking globally.
+  Building locally. Thinking globally.
   <br/>
   Code with purpose. Build with passion.
   <br/>
